@@ -1,0 +1,6 @@
+def kelime_say(text):
+    kelimeler = text.split()
+    return len(kelimeler)
+
+metin = input("Metin gir: ")
+print("Kelime sayısı:", kelime_say(metin))
