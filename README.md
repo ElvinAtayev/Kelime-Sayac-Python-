@@ -1,0 +1,1 @@
+# Kelime-Sayac-Python-
